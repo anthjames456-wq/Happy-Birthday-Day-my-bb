@@ -1,0 +1,276 @@
+
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg, #4b0082, #800080, #b57edc);
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+    overflow-x: hidden;
+}
+
+/* Main Container */
+
+.container {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1200px;
+    text-align: center;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 25px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+}
+
+/* Bigger Picture Collage */
+
+.collage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.collage img {
+    width: 320px;
+    height: 400px;
+    object-fit: cover;
+    border: 4px solid #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.collage img:hover {
+    transform: scale(1.05) rotate(2deg);
+}
+
+/* Birthday Greeting */
+
+.greeting h1 {
+    font-size: 38px;
+    color: #ffe6ff;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 5px #4b0082;
+}
+
+.greeting p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* Letter Button */
+
+.letter-button {
+    background: #ffffff;
+    color: #800080;
+    border: none;
+    padding: 15px 30px;
+    font-size: 17px;
+    font-family: inherit;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.letter-button:hover {
+    background: #ffe6ff;
+    transform: translateY(-3px);
+}
+
+/* Birthday Letter */
+
+.letter {
+    display: none;
+    margin-top: 30px;
+    padding: 30px;
+    background: #fff0ff;
+    color: #5c235c;
+    border-radius: 20px;
+    text-align: left;
+    line-height: 1.8;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 0.8s ease;
+}
+
+.letter.show {
+    display: block;
+}
+
+.letter h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #800080;
+}
+
+.letter p {
+    margin-bottom: 15px;
+}
+
+.signature {
+    text-align: right;
+    font-weight: bold;
+    color: #800080;
+}
+
+/* Floating Hearts Background */
+
+.hearts-background {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.hearts-background span {
+    position: absolute;
+    bottom: -50px;
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 25px;
+    animation: floatHearts 10s linear infinite;
+}
+
+/* Heart Positions */
+
+.hearts-background span:nth-child(1) {
+    left: 5%;
+    animation-delay: 0s;
+}
+
+.hearts-background span:nth-child(2) {
+    left: 15%;
+    animation-delay: 2s;
+}
+
+.hearts-background span:nth-child(3) {
+    left: 25%;
+    animation-delay: 4s;
+}
+
+.hearts-background span:nth-child(4) {
+    left: 35%;
+    animation-delay: 1s;
+}
+
+.hearts-background span:nth-child(5) {
+    left: 45%;
+    animation-delay: 3s;
+}
+
+.hearts-background span:nth-child(6) {
+    left: 55%;
+    animation-delay: 5s;
+}
+
+.hearts-background span:nth-child(7) {
+    left: 65%;
+    animation-delay: 2s;
+}
+
+.hearts-background span:nth-child(8) {
+    left: 75%;
+    animation-delay: 4s;
+}
+
+.hearts-background span:nth-child(9) {
+    left: 85%;
+    animation-delay: 1s;
+}
+
+.hearts-background span:nth-child(10) {
+    left: 95%;
+    animation-delay: 3s;
+}
+
+.hearts-background span:nth-child(11) {
+    left: 40%;
+    animation-delay: 6s;
+}
+
+.hearts-background span:nth-child(12) {
+    left: 80%;
+    animation-delay: 7s;
+}
+
+/* Animations */
+
+@keyframes floatHearts {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    90% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 600px) {
+
+    .container {
+        padding: 20px;
+    }
+
+    .collage img {
+        width: 100%;
+        max-width: 320px;
+        height: 350px;
+    }
+
+    .greeting h1 {
+        font-size: 28px;
+    }
+
+    .greeting p {
+        font-size: 16px;
+    }
+
+    .letter {
+        padding: 20px;
+    }
+
+}

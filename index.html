@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Bii!</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Floating hearts background -->
+    <div class="hearts-background">
+        <span>♥</span>
+        <span>♡</span>
+        <span>♥</span>
+        <span>♡</span>
+        <span>♥</span>
+        <span>♡</span>
+        <span>♥</span>
+        <span>♡</span>
+        <span>♥</span>
+        <span>♡</span>
+        <span>♥</span>
+        <span>♡</span>
+    </div>
+
+    <div class="container">
+
+        <!-- Picture collage -->
+        <div class="collage">
+            <img src="pic1.jpg" alt="Birthday picture 1">
+            <img src="pic2.jpg" alt="Birthday picture 2">
+            <img src="pic3.jpg" alt="Birthday picture 3">
+        </div>
+
+        <!-- Birthday greeting -->
+        <div class="greeting">
+            <h1>HAPPY BIRTHDAY BII!</h1>
+
+            <p>
+                Today is all about you.
+                I hope your day is filled with happiness and love.
+            </p>
+        </div>
+
+        <!-- Button to open the letter -->
+        <button class="letter-button" onclick="openLetter()">
+            Open Your Letter 💌
+        </button>
+
+        <!-- Birthday letter -->
+        <div class="letter" id="birthdayLetter">
+
+            <h2>To My Bii,</h2>
+
+            <p>
+                Happy birthday, Bii! I hope this special day brings you
+                so much happiness, love, and beautiful memories.
+                Thank you for being someone who makes my days better.
+            </p>
+
+            <p>
+                I wish you good health, success, and all the things
+                your heart is hoping for. Keep being the amazing
+                person you are.
+            </p>
+
+            <p>
+                Enjoy your day, Bii. You deserve all the happiness
+                in the world.
+            </p>
+
+            <p class="signature">
+                Love, Anju 💜
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- JavaScript for opening the letter -->
+    <script>
+        function openLetter() {
+            const letter = document.getElementById("birthdayLetter");
+
+            letter.classList.toggle("show");
+
+            if (letter.classList.contains("show")) {
+                letter.scrollIntoView({
+                    behavior: "smooth",
+                    block: "center"
+                });
+            }
+        }
+    </script>
+
+</body>
+</html>
